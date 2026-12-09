@@ -64,8 +64,6 @@
   <p>GeoInfer predicts where a photo was taken from its visual content alone, with no EXIF or GPS metadata needed. Web app with a free daily trial, plus an API.</p>
  <li><a href="https://www.geonames.org/">GeoNames</a></li>
   <p>The GeoNames geographical database covers all countries and contains over eleven million placenames.</p>
- <li><a href="https://geospy.ai/">Geospy</a></li>
-  <p>Geospy will try to locate where an image was taken using AI</p>
  <li><a href="https://www.mapdevelopers.com/">Google Map Developers</a></li>
   <p>Map Developers provides prebuilt google maps functionality, along with custom built implementations made to your specifications.</p>
  <li><a href="https://google.com/maps">Google Maps</a></li>
